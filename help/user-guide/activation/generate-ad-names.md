@@ -36,6 +36,10 @@ Create a template from your existing naming-convention file, then review the ext
 
    If templates already exist, open **[!UICONTROL Ad name template]**, then select **[!UICONTROL Create template]**.
 
+   In Settings, **[!UICONTROL Set up]** appears beside **[!UICONTROL Ad name template]**:
+
+   ![Ad name template area in Settings with a Set up button.](images/ad-naming-01-settings.png)
+
 1. Select **[!UICONTROL Select file]** in the **[!UICONTROL Upload file]** dialog.
 1. Choose your Excel file.
 
@@ -44,6 +48,10 @@ Create a template from your existing naming-convention file, then review the ext
 1. Review the fields, allowed values, and **[!UICONTROL Ad name preview]**.
 
    The preview uses sample values, not the details of a specific ad.
+
+   The editor shows the extracted template's preview, separator, ordered fields, rules, and platform selector:
+
+   ![Naming template editor with an ad name preview, underscore separator, 12 ordered fields, Template rules, Preferred platforms, and Save and Cancel controls.](images/ad-naming-04-template-editor.png)
 
 1. Select **[!UICONTROL Save]**.
 
@@ -76,6 +84,8 @@ Edit a saved template to adjust its name, fields, separator, or rules.
 1. Enter any **[!UICONTROL Field rules]** needed to choose or format that field's value.
 
    For the `creativeVersion` free-text field, enter this example rule: `Use the experience name as a starting value, with spaces removed.`
+
+   ![Edit a field dialog with Type set to Free text, Name set to creativeVersion, the example rule to use the experience name with spaces removed, and a Save button.](images/ad-naming-06-free-text-field.png)
 
 1. Select **[!UICONTROL Save]** in the field dialog.
 
@@ -134,6 +144,10 @@ When you first create an activation, each ad's initial name depends on its platf
    Wait for **[!UICONTROL Generating ad names]** to finish before reviewing the results.
 
 1. Review the **[!UICONTROL Ad name]** column.
+
+   The example shows **[!UICONTROL Generate ad name]**, rows marked **[!UICONTROL Ready to activate]**, and **[!UICONTROL Send to platforms]**. The displayed ad names are truncated.
+
+   ![Activation table with four Meta image ads marked Ready to activate and Generate ad name and Send to platforms controls.](images/ad-naming-11-ready-to-activate.png)
 
 Generation applies to all ads on platforms with an assigned template, except ads with [custom name overrides](#use-a-custom-ad-name). Names are not generated automatically when you open the table.
 
